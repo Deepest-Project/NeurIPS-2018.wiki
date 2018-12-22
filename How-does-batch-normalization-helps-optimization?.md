@@ -1,8 +1,8 @@
-## target (What?)
+## target
 
-## Problem (Why?)
+## Problem 
 
-## Method (How?)
+## Method
 
 ## Results 
 
