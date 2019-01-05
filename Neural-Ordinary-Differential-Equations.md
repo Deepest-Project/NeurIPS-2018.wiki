@@ -29,7 +29,7 @@ ODE solver는 존재한다. 그러나 optimization은?
 > 개인적으로 불명확한 부분은 저 gradient에 대한 ODE를 계산하기 위해 state의 값을 계산해야하는데 이 state의 값을 계산하기 위해서는 ODE를 또 풀어야 합니다... 즉, 이중적분같은 느낌인데 이것도 어떻게 풀 수 있나 봅니다. 
 
 ## Notation 
-noatation의 수식만 
+noatation의 수식은 말로 설명하겠습니다.
 
 ## Results 
 이 부분은 논문으로 대체하겠습니다. 
